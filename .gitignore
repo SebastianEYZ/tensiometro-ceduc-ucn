@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Datos locales / sensibles (no subir)
+tensiometro.db
+tensiometro_config.json
+datos_tensiometro.txt
+estado_ui.txt
+*.bak_*
+*.db
